@@ -1,15 +1,9 @@
-# Provenance and versions
+# Source and preservation
 
-This distribution combines the final model 0.5 archive with the publication figures accompanying manuscript v04, including the November 5 monochrome Figure 2 revision.
+The [November source commit](https://github.com/murrayrudd/bitcoin-financialization-time-preference/tree/90dccd9a8251f52e186b5b79fe8cd47f1746a2da) preserves the complete 0.5.1 distribution for [SSRN 7682178](https://doi.org/10.2139/ssrn.7682178), including its original README, citation, scripts, verification report and checksums. The files in `model/` and `publication/` retain their original contents and paths here. The version 0.4 files in `model/previous/` are regression fixtures.
 
-Model source, experiment runner, numerical tests, saved results, specification, propositions, and assumption register retain their source bytes. Three version 0.4 files support exact nesting checks. No model equations or parameters changed during packaging.
+The December paper adds [separate activities](../expanded/model.py), [experimental results](../expanded/results/), [manuscript calculations](../expanded/manuscript.py) and plot sources. The December driver uses the original model directly. The [comparison script](../expanded/compare_original.py) authenticates the original solver by its Git blob ID and checks engagement, monitoring, understanding, capacity, pressure and the normalized rate in 972 cases. See the [comparison results](../expanded/results/original_check.json).
 
-The evidence ledger retains all 36 research records and analytical descriptions; private Google Drive identifiers and access links have been removed. The private archive inventory, internal delivery identifiers, development memo, document-building utilities, and nested older archives are omitted. None is required for reproduction. The inherited source-provenance record describes earlier literature work; it does not imply a new literature review.
+The [full verification record](VERIFICATION.json) covers both models. [MATERIALS_MANIFEST.json](../MATERIALS_MANIFEST.json) covers the files in this package except itself. The manuscript number, software package version and original model number serve different purposes; see the [version history](../CHANGELOG.md).
 
-Publication figure source and exports retain the latest figure package. The source figure manifest records those exports. MATERIALS_MANIFEST.json covers this distribution excluding itself.
-
-README layout and author information follow:
-- https://github.com/murrayrudd/strategy-financing-rdm-v2
-- https://github.com/murrayrudd/agent-payment-choice-experiments
-
-Package 0.5.1 denotes public packaging and figure presentation; the model remains 0.5.
+The repository contains replication materials, not the papers or private research files. The original evidence ledger describes the research used in the November study. Neither analysis uses investor records.

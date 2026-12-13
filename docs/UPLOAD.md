@@ -1,13 +1,6 @@
-# Initial GitHub upload
+# Working paper records
 
-Suggested repository name: bitcoin-financialization-time-preference
+- **December: Financialization and the Discretion to Hold.** See the [current paper and DOI status](../README.md), [replication guide](REPRODUCING.md) and [manuscript map](../expanded/README.md).
+- **November: Financialization and the Erosion of Patience.** [SSRN abstract](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682178) · [DOI](https://doi.org/10.2139/ssrn.7682178) · [Original replication package](https://github.com/murrayrudd/bitcoin-financialization-time-preference/tree/90dccd9a8251f52e186b5b79fe8cd47f1746a2da).
 
-Suggested description: Institutional mechanisms linking Bitcoin financialization, engagement, and effective time preference. Model, results, and replication materials.
-
-Extract the supplied ZIP. The contents of the bitcoin-financialization-time-preference folder belong at the repository root, so README.md appears on the landing page.
-
-For browser upload, create an empty repository, choose Add file → Upload files, and upload the extracted folder contents. Include the .github and .gitignore entries. Do not upload the ZIP as the only repository file.
-
-For Git, initialize the extracted folder, add the files, commit, and push to the newly created repository. The package includes a replication workflow that runs when files reach GitHub.
-
-README.md and CITATION.cff identify the accompanying SSRN working paper by its DOI, 10.2139/ssrn.7682178.
+The DOI for the November study identifies the pooled analysis only. The [version history](../CHANGELOG.md) explains how the two analyses relate.

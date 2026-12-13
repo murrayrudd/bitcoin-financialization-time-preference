@@ -6,6 +6,8 @@ import json
 ROOT = Path(__file__).resolve().parents[1]
 
 def main():
+    if not __debug__:
+        raise SystemExit("Run without -O to enable checks.")
     manifest = json.loads((ROOT / "MATERIALS_MANIFEST.json").read_text())
     for item in manifest["files"]:
         p = ROOT / item["path"]

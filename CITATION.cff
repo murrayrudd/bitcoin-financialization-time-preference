@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying working paper and identify the model, package version, and repository commit."
-title: "Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience: Replication materials"
+message: "Cite the paper corresponding to the model used. Report the package version and commit."
+title: "Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold (replication materials)"
 type: software
 repository-code: "https://github.com/murrayrudd/bitcoin-financialization-time-preference"
-version: 0.5.1
-date-released: 2026-11-05
+version: "1.0.0"
+date-released: "2026-12-13"
 authors:
   - family-names: Rudd
     given-names: Murray A.
@@ -12,12 +12,21 @@ authors:
 license: MIT
 preferred-citation:
   type: unpublished
-  title: "Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience"
+  title: "Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold"
   authors:
     - family-names: Rudd
       given-names: Murray A.
       orcid: "https://orcid.org/0000-0001-9533-5070"
   year: 2026
-  doi: "10.2139/ssrn.7682178"
-  url: "https://doi.org/10.2139/ssrn.7682178"
-  notes: "SSRN working paper."
+  notes: "December working paper. Replication package 1.0.0."
+references:
+  - type: unpublished
+    title: "Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience"
+    authors:
+      - family-names: Rudd
+        given-names: Murray A.
+        orcid: "https://orcid.org/0000-0001-9533-5070"
+    year: 2026
+    doi: "10.2139/ssrn.7682178"
+    url: "https://doi.org/10.2139/ssrn.7682178"
+    notes: "November SSRN working paper. Pooled model 0.5, replication package 0.5.1."

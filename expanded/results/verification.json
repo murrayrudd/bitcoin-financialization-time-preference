@@ -1,0 +1,14 @@
+{
+  "table3_cells": 30,
+  "B3_cells": 15,
+  "optimizer_checks": 288,
+  "max_effort_error": 6.842569379994501e-07,
+  "max_cost_error": 5.326850072151501e-13,
+  "active_floor_binding_budget_and_zero_task": [
+    149,
+    92,
+    8
+  ],
+  "integral_checks": 100,
+  "max_integral_error": 7.105427357601002e-15
+}

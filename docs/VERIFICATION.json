@@ -1,7 +1,7 @@
 {
   "full_regeneration": true,
-  "result_tables_compared": 16,
-  "model_verification": {
+  "pooled_tables": 16,
+  "pooled_checks": {
     "all_passed": true,
     "check_count": 19,
     "checks": [
@@ -119,6 +119,35 @@
       }
     ]
   },
-  "figure_exports_rebuilt": 12,
+  "pooled_restriction": {
+    "blob": "0eb3f03dc175cdd9d00efbd044d6408960f53607",
+    "rows": 972,
+    "max_difference": 1.758593271006248e-13
+  },
+  "review_counts": {
+    "rise": 953,
+    "fall": 19,
+    "cross": 57,
+    "aligned_cross": 5,
+    "D_below_optional_below_H_below_minimum": 53,
+    "D_below_optional_below_M": 643
+  },
+  "expanded_tables": 26,
+  "expanded_checks": {
+    "table3_cells": 30,
+    "B3_cells": 15,
+    "optimizer_checks": 288,
+    "max_effort_error": 6.842569379994501e-07,
+    "max_cost_error": 5.326850072151501e-13,
+    "active_floor_binding_budget_and_zero_task": [
+      149,
+      92,
+      8
+    ],
+    "integral_checks": 100,
+    "max_integral_error": 7.105427357601002e-15
+  },
+  "publication_exports_rebuilt": 12,
+  "expanded_exports_rebuilt": 11,
   "all_passed": true
 }

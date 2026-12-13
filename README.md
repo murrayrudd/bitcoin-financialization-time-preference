@@ -1,77 +1,65 @@
-# Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience
+# Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold
 
-Self-contained model, saved results, and replication materials for Murray A. Rudd's **Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience**.
+**Murray A. Rudd** · December 2026 working paper · Replication package **1.0.0**  
+**SSRN DOI: pending**
 
-**[Read the working paper on SSRN](https://doi.org/10.2139/ssrn.7682178)** · Model version **0.5** · Replication package **0.5.1**.
+Who can transfer the Bitcoin, and who can decide to leave an investment alone? A holder can keep the keys and still have to justify the position at regular intervals. An investor who delegates custody may have more time to consider what the savings will pay for in retirement. The model compares these arrangements for the same holder, with the same Bitcoin exposure and underlying psychological patience.
 
-The study asks whether financialization can raise effective time preference relative to engaged independent holding when the same holder has the same Bitcoin exposure and baseline psychological patience. Institutional arrangements differ in independent control, operational assistance, monitoring incentives, and the consequences of financial review. Those features change attention allocation, maintained understanding, and decision pressure.
+## Research history and model development
 
-## Main findings
+| Working paper | Replication materials |
+| --- | --- |
+| **December 2026** · *Financialization and the Discretion to Hold* | [Separate activities and review requirements](expanded/) · [Table and figure guide](expanded/README.md) · [Results](expanded/results/) |
+| **November 2026** · [*Financialization and the Erosion of Patience*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682178) · [DOI: 10.2139/ssrn.7682178](https://doi.org/10.2139/ssrn.7682178) | [Original package 0.5.1](https://github.com/murrayrudd/bitcoin-financialization-time-preference/tree/90dccd9a8251f52e186b5b79fe8cd47f1746a2da) · [Pooled model 0.5](model/) · [Original figures](publication/) |
 
-- Financialization can weaken support for patient holding without changing Bitcoin's monetary properties. The reference normalized effective rate is **0.767 under consequential service versus 0.397 under engaged independent holding**.
-- Both rates remain below the common baseline of 1. Financialization produces a smaller modeled reduction in discounting relative to that baseline; the baseline is not an observed pre-adoption rate.
-- Independent control does not eliminate consequential review pressure. Retaining control with consequential review gives a reference rate of **0.591**.
-- Operational assistance and pressure relief provide different benefits. Sufficient pressure relief can reverse some comparisons, while complementarity can support engagement when attention remains available.
+The November paper treated engagement as one activity. In its reference comparison, the normalized effective discount rate was **0.397** for independent holding and **0.767** for a financial service involving consequential review. Both were below the common baseline of 1. That baseline is a modeling convention, not an observed rate before Bitcoin adoption.
 
-These are conditional theoretical results. The temporal links are explicit hypotheses, and scenario counts do not represent population frequencies.
+The December paper separates technical practice from consideration of future needs. Delegating wallet management can free attention for planning. A requirement to review performance can absorb some of that attention and increase the pressure to reconsider the investment, even when no sale is required. The original result remains reproducible under the earlier assumptions. The broader analysis identifies when the ranking can reverse.
 
-## Get the complete materials
+## What changes when review becomes mandatory?
 
-All replication files are included directly in the repository. Use GitHub's **Code → Download ZIP** and extract the folder, or clone [this repository](https://github.com/murrayrudd/bitcoin-financialization-time-preference). No earlier repository, private archive, external dataset, or model-provider account is required.
+In the [Table 3 comparison](expanded/results/table3.csv), the delegated service is the same in both cases. Only the minimum monitoring requirement changes.
 
-## Reproduce
+| Arrangement | Normalized effective discount rate |
+| --- | ---: |
+| Delegated custody, voluntary review | 0.376 |
+| Independent holding | 0.397 |
+| Delegated custody, required review | 0.417 |
 
-Use **Python 3.12.14** and the pinned dependencies:
+Here, both the holder’s understanding of future needs and the pressure to respond favor delegation when review is voluntary. Both favor independent holding when the minimum binds. A minimum below the amount the holder would choose has no effect.
+
+Across [972 paired configurations](expanded/results/minimum_effect.csv), the requirement raised the rate relative to voluntary review in 953 and lowered it in 19. Of the 155 configurations in which voluntary review gave a lower rate than independent holding, [57 crossed above it](expanded/results/crossings.csv). In five of those cases both underlying influences reversed together, as in Table 3. These counts describe the experimental design. They do not estimate the prevalence of any outcome among Bitcoin holders.
+
+## Reproduce both papers
+
+[Download the repository](https://github.com/murrayrudd/bitcoin-financialization-time-preference/archive/refs/heads/main.zip) or clone it. From the repository root, use Python 3.12 in a fresh environment:
 
 ~~~bash
-python -m venv .venv
-# Activate .venv using the command for your operating system.
 python -m pip install -r requirements.txt
 python scripts/verify_package.py
 python scripts/reproduce.py --full --figures
 ~~~
 
-On Windows, py -3.12 can replace python. Installation requires internet access; research computations use local files only.
-
-The full command uses a temporary copy, reruns the experiments and 19 numerical checks, compares every regenerated CSV result table with its saved counterpart, and rebuilds the publication figures. It preserves the distributed results. Omit --full --figures for a faster numerical check. See [replication instructions](docs/REPRODUCING.md).
+The calculations use no investor data or external services. The full run works in a temporary directory and compares all 42 regenerated CSV tables with the saved results. See [reproduction instructions](docs/REPRODUCING.md) and the [verification record](docs/VERIFICATION.json).
 
 ## Find the evidence
 
-| Material | Location |
-| --- | --- |
-| Allocation solver, states, discounting, analytical boundaries | [Model source](model/src/model.py) |
-| Experiment definitions and settings | [Experiment runner](model/run_experiments.py) · [Configuration](model/results/configuration.json) |
-| Complete saved results and output definitions | [Results](model/results/) · [Output map](model/results/README.md) |
-| Specification, propositions, assumptions | [Specification](model/docs/model_specification.md) · [Propositions](model/docs/propositions.md) · [Assumptions](model/docs/assumptions.json) |
-| Literature roles and interpretation boundaries | [Evidence ledger](model/docs/evidence_ledger.csv) · [Source provenance](model/docs/source_provenance.json) |
-| Figure source and exact plotting data | [Publication materials](publication/) |
-| Manuscript figures | [PNG](publication/png/) · [SVG](publication/svg/) · [PDF](publication/pdf/) |
-| Manuscript-to-output map | [Manuscript map](docs/MANUSCRIPT_MAP.md) |
-| Numerical checks and package verification | [Model checks](model/tests/verify.py) · [Verification record](docs/VERIFICATION.json) |
-| Version history and distribution choices | [Provenance](docs/PROVENANCE.md) |
-
-## Research basis
-
-**Rudd, M. A. (2026).** *Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience*. SSRN working paper. [10.2139/ssrn.7682178](https://doi.org/10.2139/ssrn.7682178).
-
-The manuscript and third-party papers are not included.
+| Material | December analysis | November analysis |
+| --- | --- | --- |
+| Model and experiments | [Allocation, timing and tests](expanded/model.py) · [Manuscript calculations](expanded/manuscript.py) | [Pooled solver](model/src/model.py) · [Experiments](model/run_experiments.py) |
+| Tables and figures | [Current manuscript map](expanded/README.md) | [Earlier manuscript map](docs/MANUSCRIPT_MAP.md) |
+| Numerical checks | [Comparison with original code](expanded/results/original_check.json) · [Numerical checks](expanded/results/verification.json) | [Regression tests](model/tests/verify.py) · [Check results](model/results/verification.json) |
+| Interpretation | [Review thresholds](expanded/results/review_boundaries.csv) · [Paired comparisons](expanded/results/table7.csv) | [Assumptions](model/docs/assumptions.json) · [Evidence ledger](model/docs/evidence_ledger.csv) |
 
 ## Citation
 
-Please cite the accompanying paper and identify **model version 0.5**, **replication package 0.5.1**, and the repository commit used:
+Cite the paper corresponding to the analysis and report the package version and commit used. [CITATION.cff](CITATION.cff) identifies the current paper and lists the earlier paper separately.
 
-~~~bibtex
-@unpublished{Rudd2026BitcoinFinancialization,
-  author = {Rudd, Murray A.},
-  title = {Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience},
-  year = {2026},
-  note = {SSRN working paper},
-  doi = {10.2139/ssrn.7682178},
-  url = {https://doi.org/10.2139/ssrn.7682178}
-}
-~~~
+- Rudd, M. A. (2026). *Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold*. Working paper. Replication package 1.0.0.
+- Rudd, M. A. (2026). *Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience*. SSRN working paper. [10.2139/ssrn.7682178](https://doi.org/10.2139/ssrn.7682178). Replication package 0.5.1.
 
-[CITATION.cff](CITATION.cff) supplies machine-readable software metadata and the preferred paper citation through GitHub's **Cite this repository** option.
+[Version history](CHANGELOG.md) · [Source and preservation details](docs/PROVENANCE.md)
+
 
 ## License
 

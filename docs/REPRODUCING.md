@@ -1,18 +1,24 @@
-# Reproduction
+# Reproducing both analyses
 
-Run commands from the repository root using Python 3.12.14 and requirements.txt.
+Use Python 3.12 and a fresh virtual environment. Run from the extracted repository root. On Windows, `py -3.12` can replace `python`. Keep assertions enabled (do not use `-O`). Only installation requires network access.
 
-| Command | Purpose |
+~~~bash
+python -m pip install -r requirements.txt
+python scripts/verify_package.py
+python scripts/reproduce.py --full --figures
+~~~
+
+| Command or option | Checks |
 | --- | --- |
-| python scripts/verify_package.py | Check every distributed research file against SHA-256 digests |
-| python scripts/reproduce.py | Run 19 substantive numerical checks in a temporary copy |
-| python scripts/reproduce.py --full | Regenerate experiments, compare every result CSV, and run numerical checks |
-| python scripts/reproduce.py --full --figures | Also rebuild publication graphics using regenerated results |
-| python publication/make_figures.py | Save all publication figures in place from supplied plotting CSVs |
-| python publication/make_figures.py --figure 2 | Save only the monochrome Figure 2 in place |
+| `python scripts/verify_package.py` | SHA-256 of every listed file, plus byte identity of the November plotting inputs and corresponding result tables. |
+| `python scripts/reproduce.py` | Original numerical tests and a direct comparison of the pooled restriction with the original solver. |
+| `--full` | Regenerates all 16 November and 26 December CSVs, checks numerical results and table labels, and verifies the review counts. Includes the two plots produced by the manuscript calculations. |
+| `--full --figures` | Also rebuilds the remaining plots and checks all 12 November and 11 December exports, including the earlier diagram. The author’s [Figure 1](../expanded/Figure-1.emf) is a supplied drawing. |
 
-The wrapper leaves distributed files unchanged, removes its temporary copy, prints a JSON report, and exits unsuccessfully if a check fails. Numerical comparisons use relative tolerance 1e-9 and absolute tolerance 1e-11. Text columns and row/column identities must match. Figure metadata and rendering can vary across environments; graphics are checked for successful reconstruction, not pixel identity.
+The driver uses temporary copies, excludes the saved result CSVs from full regeneration, and prints a JSON report to standard output. A failed check exits with an error. Numerical table comparisons use relative tolerance 1e-9 and absolute tolerance 1e-11. Figure exports are checked for successful generation, not byte identity. Rendering and PDF dates can differ across systems.
 
-The original model/run_experiments.py writes results and development figures within model/. Its graphics precede the manuscript's final figure design; use publication/ for manuscript figures.
+**December:** [Table and figure guide](../expanded/README.md). The separate activity model and integrated driver use the November code included here. No second download is required.
 
-The implementation uses position increment b; the manuscript uses normalized position s = 1 + b. Reference b = 1 therefore means s = 2.
+**November:** [Manuscript map](MANUSCRIPT_MAP.md). Original plots in `model/figures` are development outputs. Use [publication](../publication/) for the November manuscript. The implementation uses position increment b; the manuscript uses normalized position s = 1 + b. Reference b = 1 means s = 2.
+
+To repeat the original analysis in isolation, use the [November snapshot](https://github.com/murrayrudd/bitcoin-financialization-time-preference/tree/90dccd9a8251f52e186b5b79fe8cd47f1746a2da) and the instructions in that snapshot.

@@ -1,6 +1,6 @@
 # Manuscript to output map
 
-This map refers to manuscript draft v04, November 5, 2026. Numerical paths below are relative to model/results/.
+This map refers to the [November paper](https://doi.org/10.2139/ssrn.7682178). For the December paper see the [expanded manuscript guide](../expanded/README.md). Numerical paths below are relative to model/results/.
 
 | Manuscript item | Source |
 | --- | --- |

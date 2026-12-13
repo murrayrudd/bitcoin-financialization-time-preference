@@ -14,3 +14,25 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python scripts/verify_package.py
       - run: python scripts/reproduce.py --full --figures
+  publish:
+    name: Publish the two working paper snapshots
+    needs: reproduce
+    if: >-
+      github.event_name == 'push' && github.repository == 'murrayrudd/bitcoin-financialization-time-preference' &&
+      github.ref == 'refs/heads/main' && github.event.before == '90dccd9a8251f52e186b5b79fe8cd47f1746a2da' &&
+      github.event.head_commit.message == 'Publish replication package 1.0.0 for Financialization and the Discretion to Hold'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Release the preserved and expanded packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release create v0.5.1 --target 90dccd9a8251f52e186b5b79fe8cd47f1746a2da --latest=false \
+            --title "0.5.1 · Financialization and the Erosion of Patience" \
+            --notes "Original pooled model 0.5 and November replication materials for [Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience](https://doi.org/10.2139/ssrn.7682178). The source archives preserve the original files at the November commit."
+          gh release create v1.0.0 --target "$GITHUB_SHA" --latest \
+            --title "1.0.0 · Financialization and the Discretion to Hold" \
+            --notes "Replication package for **Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold**. The expanded analysis separates technical practice from consideration of future needs and compares voluntary and required review. Includes the original model, all 42 result tables and the integrated verification driver. [Paper links and citation](https://github.com/murrayrudd/bitcoin-financialization-time-preference) · [Earlier package](https://github.com/murrayrudd/bitcoin-financialization-time-preference/tree/90dccd9a8251f52e186b5b79fe8cd47f1746a2da)."

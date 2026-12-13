@@ -1,6 +1,7 @@
 # Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold
 
-**Murray A. Rudd** · December 2026 working paper · Replication package **1.0.0**  
+**Murray A. Rudd** · December 2026 working paper · Replication package **1.0.0**
+
 **SSRN DOI: pending**
 
 Who can transfer the Bitcoin, and who can decide to leave an investment alone? A holder can keep the keys and still have to justify the position at regular intervals. An investor who delegates custody may have more time to consider what the savings will pay for in retirement. The model compares these arrangements for the same holder, with the same Bitcoin exposure and underlying psychological patience.
@@ -15,6 +16,8 @@ Who can transfer the Bitcoin, and who can decide to leave an investment alone? A
 The November paper treated engagement as one activity. In its reference comparison, the normalized effective discount rate was **0.397** for independent holding and **0.767** for a financial service involving consequential review. Both were below the common baseline of 1. That baseline is a modeling convention, not an observed rate before Bitcoin adoption.
 
 The December paper separates technical practice from consideration of future needs. Delegating wallet management can free attention for planning. A requirement to review performance can absorb some of that attention and increase the pressure to reconsider the investment, even when no sale is required. The original result remains reproducible under the earlier assumptions. The broader analysis identifies when the ranking can reverse.
+
+**Download a specific package:** [December 1.0.0 ZIP](https://github.com/murrayrudd/bitcoin-financialization-time-preference/archive/refs/heads/archive/december-2026-v1.0.0.zip) · [November 0.5.1 ZIP](https://github.com/murrayrudd/bitcoin-financialization-time-preference/archive/90dccd9a8251f52e186b5b79fe8cd47f1746a2da.zip)
 
 ## What changes when review becomes mandatory?
 

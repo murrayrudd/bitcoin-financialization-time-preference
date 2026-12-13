@@ -9,8 +9,8 @@
     },
     {
       "path": ".github/workflows/replication.yml",
-      "size_bytes": 2345,
-      "sha256": "76df757a8a7d063e7a3c2945c81d2aed438c746817aaf9ba652a21423edf9df9"
+      "size_bytes": 451,
+      "sha256": "77777b1167366f59189cd39dac9a3ce3f2b1dd9492bb609eb0cc30e773945103"
     },
     {
       "path": ".gitignore",
@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 6098,
-      "sha256": "a8c844d8159954470db972fec7d6c5f0c85b9a9d3549f9953a501d3b5e5fefbd"
+      "size_bytes": 6425,
+      "sha256": "6d2f76c5464712bba188c6d870e20c30288179120fe735b5d30ab7eebf79daaa"
     },
     {
       "path": "docs/MANUSCRIPT_MAP.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "docs/PROVENANCE.md",
-      "size_bytes": 1571,
-      "sha256": "42df964bcdfc50081b39ad9ab6b2d50cd69b2de68f7b1aeb5310bea86d1fa235"
+      "size_bytes": 1940,
+      "sha256": "4e068674dc195d956bb5782d3bd36a6e86f42809024cdf467671984be1f4f743"
     },
     {
       "path": "docs/REPRODUCING.md",

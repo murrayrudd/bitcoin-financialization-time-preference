@@ -1,8 +1,8 @@
-# Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold
+# Bitcoin financialization and effective time preference
 
 **Murray A. Rudd** · December 2026 working paper · Replication package **1.0.0**
 
-**SSRN DOI: pending**
+**[SSRN working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823578)**
 
 Who can transfer the Bitcoin, and who can decide to leave an investment alone? A holder can keep the keys and still have to justify the position at regular intervals. An investor who delegates custody may have more time to consider what the savings will pay for in retirement. The model compares these arrangements for the same holder, with the same Bitcoin exposure and underlying psychological patience.
 
@@ -10,7 +10,7 @@ Who can transfer the Bitcoin, and who can decide to leave an investment alone? A
 
 | Working paper | Replication materials |
 | --- | --- |
-| **December 2026** · *Financialization and the Discretion to Hold* | [Separate activities and review requirements](expanded/) · [Table and figure guide](expanded/README.md) · [Results](expanded/results/) |
+| **December 2026** · [*Bitcoin financialization and effective time preference*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823578) | [Separate activities and review requirements](expanded/) · [Table and figure guide](expanded/README.md) · [Results](expanded/results/) |
 | **November 2026** · [*Financialization and the Erosion of Patience*](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7682178) · [DOI: 10.2139/ssrn.7682178](https://doi.org/10.2139/ssrn.7682178) | [Original package 0.5.1](https://github.com/murrayrudd/bitcoin-financialization-time-preference/tree/90dccd9a8251f52e186b5b79fe8cd47f1746a2da) · [Pooled model 0.5](model/) · [Original figures](publication/) |
 
 The November paper treated engagement as one activity. In its reference comparison, the normalized effective discount rate was **0.397** for independent holding and **0.767** for a financial service involving consequential review. Both were below the common baseline of 1. That baseline is a modeling convention, not an observed rate before Bitcoin adoption.
@@ -58,7 +58,7 @@ The calculations use no investor data or external services. The full run works i
 
 Cite the paper corresponding to the analysis and report the package version and commit used. [CITATION.cff](CITATION.cff) identifies the current paper and lists the earlier paper separately.
 
-- Rudd, M. A. (2026). *Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold*. Working paper. Replication package 1.0.0.
+- Rudd, M. A. (2026). *Bitcoin financialization and effective time preference*. [SSRN working paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823578). Replication package 1.0.0.
 - Rudd, M. A. (2026). *Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience*. SSRN working paper. [10.2139/ssrn.7682178](https://doi.org/10.2139/ssrn.7682178). Replication package 0.5.1.
 
 [Version history](CHANGELOG.md) · [Source and preservation details](docs/PROVENANCE.md)

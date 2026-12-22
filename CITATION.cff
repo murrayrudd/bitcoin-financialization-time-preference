@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Cite the paper corresponding to the model used. Report the package version and commit."
-title: "Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold (replication materials)"
+title: "Bitcoin financialization and effective time preference (replication materials)"
 type: software
 repository-code: "https://github.com/murrayrudd/bitcoin-financialization-time-preference"
 version: "1.0.0"
@@ -12,13 +12,14 @@ authors:
 license: MIT
 preferred-citation:
   type: unpublished
-  title: "Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold"
+  title: "Bitcoin financialization and effective time preference"
   authors:
     - family-names: Rudd
       given-names: Murray A.
       orcid: "https://orcid.org/0000-0001-9533-5070"
   year: 2026
-  notes: "December working paper. Replication package 1.0.0."
+  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823578"
+  notes: "December SSRN working paper. Replication package 1.0.0."
 references:
   - type: unpublished
     title: "Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience"

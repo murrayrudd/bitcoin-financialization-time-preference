@@ -24,8 +24,8 @@
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 1272,
-      "sha256": "ff1ced2507a0019214aba417a6213bed49a046ae3f8c9a02e563d5d3f3e727cd"
+      "size_bytes": 1290,
+      "sha256": "b5a7b04cab901d4b866f638d83a3e0d6fc4fb5a8256ef2d41d099231f40dd6c7"
     },
     {
       "path": "LICENSE.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 6425,
-      "sha256": "6d2f76c5464712bba188c6d870e20c30288179120fe735b5d30ab7eebf79daaa"
+      "size_bytes": 6575,
+      "sha256": "b584932e6b4e20cd60ed798423ce2597e636922a08e63ef97d4d816a6cafbe49"
     },
     {
       "path": "docs/MANUSCRIPT_MAP.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "docs/UPLOAD.md",
-      "size_bytes": 706,
-      "sha256": "4d8df6644a072d31e34ec74e5862f95aa265fc7bd97094eeae7b535baadcddca"
+      "size_bytes": 790,
+      "sha256": "1ae1b539f835e812f79bd58f3f8acfa00023342d51e1292a6e407be986381edc"
     },
     {
       "path": "docs/VERIFICATION.json",

@@ -19,13 +19,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 1986,
-      "sha256": "bd8072ff0051fd2d256ef244d78ee4459a4c410e6d34d2cc560d0051272b48ca"
+      "size_bytes": 2036,
+      "sha256": "fb8c023437a7933f1f037cb108df364ddc7a9e63fea98c11e7bd153600e7eafd"
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 1290,
-      "sha256": "b5a7b04cab901d4b866f638d83a3e0d6fc4fb5a8256ef2d41d099231f40dd6c7"
+      "size_bytes": 1410,
+      "sha256": "1b89a75cbec9a7308d07dfc858504f42c824f0f9e35f55129d4ba4403f2dab79"
     },
     {
       "path": "LICENSE.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 6575,
-      "sha256": "b584932e6b4e20cd60ed798423ce2597e636922a08e63ef97d4d816a6cafbe49"
+      "size_bytes": 6980,
+      "sha256": "ca372f71d4c6edb6bdf9c0bd2d09ee03d849fd654828082898b4c1a8524cd9a9"
     },
     {
       "path": "docs/MANUSCRIPT_MAP.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "docs/UPLOAD.md",
-      "size_bytes": 790,
-      "sha256": "1ae1b539f835e812f79bd58f3f8acfa00023342d51e1292a6e407be986381edc"
+      "size_bytes": 854,
+      "sha256": "12fc90dbdce813572ec7a6d4257d3ed33a5aad3dacf93221e8b7d3686e36b836"
     },
     {
       "path": "docs/VERIFICATION.json",
@@ -461,6 +461,11 @@
       "path": "model/tests/verify.py",
       "size_bytes": 10457,
       "sha256": "1741cdb12b5222e74c4cd46b4826b5e4bad027adab57387b292da8bfa0b95f38"
+    },
+    {
+      "path": "paper/Rudd-2026-Bitcoin-financialization-and-effective-time-preference.pdf",
+      "size_bytes": 1136307,
+      "sha256": "4bbf9683c0348db71b212d8d8cf5d155e1441e136c703b1e67fa148930ade9fa"
     },
     {
       "path": "publication/README.md",

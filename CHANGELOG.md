@@ -2,7 +2,7 @@
 
 ## 1.0.0 · December 13, 2026
 
-**Same Bitcoin, Different Time Horizons: Financialization and the Discretion to Hold**
+**[Bitcoin financialization and effective time preference](paper/Rudd-2026-Bitcoin-financialization-and-effective-time-preference.pdf)**
 
 The expanded model distinguishes the authority to transfer Bitcoin from discretion over financial review. It separates technical practice from interpretation of future needs, varies the contribution of practice to understanding, and allows for costs of responding to financial information. It also tracks the adjustment after a change in custody.
 

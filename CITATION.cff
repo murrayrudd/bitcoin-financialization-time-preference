@@ -18,8 +18,8 @@ preferred-citation:
       given-names: Murray A.
       orcid: "https://orcid.org/0000-0001-9533-5070"
   year: 2026
-  url: "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7823578"
-  notes: "December SSRN working paper. Replication package 1.0.0."
+  url: "https://github.com/murrayrudd/bitcoin-financialization-time-preference/blob/main/paper/Rudd-2026-Bitcoin-financialization-and-effective-time-preference.pdf"
+  notes: "Working paper, December 13, 2026. Submitted to SSRN. Replication package 1.0.0."
 references:
   - type: unpublished
     title: "Same Bitcoin, Different Time Horizons: Financialization and the Erosion of Patience"

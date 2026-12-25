@@ -19,13 +19,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size_bytes": 2036,
-      "sha256": "fb8c023437a7933f1f037cb108df364ddc7a9e63fea98c11e7bd153600e7eafd"
+      "size_bytes": 2096,
+      "sha256": "e62c866454dedcd3c646ea3f1b5a8884efca81879b179489ca52073997ebd92a"
     },
     {
       "path": "CITATION.cff",
-      "size_bytes": 1410,
-      "sha256": "1b89a75cbec9a7308d07dfc858504f42c824f0f9e35f55129d4ba4403f2dab79"
+      "size_bytes": 1307,
+      "sha256": "682fc366133879cfc52b3897ff05a5e13365e021bfab944620dcaf190b30b28f"
     },
     {
       "path": "LICENSE.md",
@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 6980,
-      "sha256": "ca372f71d4c6edb6bdf9c0bd2d09ee03d849fd654828082898b4c1a8524cd9a9"
+      "size_bytes": 7104,
+      "sha256": "90635cbac39bd65fb7e582df99cbe29ceee601745a675a3ac2476880abe3b040"
     },
     {
       "path": "docs/MANUSCRIPT_MAP.md",
@@ -49,8 +49,8 @@
     },
     {
       "path": "docs/PROVENANCE.md",
-      "size_bytes": 1940,
-      "sha256": "4e068674dc195d956bb5782d3bd36a6e86f42809024cdf467671984be1f4f743"
+      "size_bytes": 2067,
+      "sha256": "e2d33c2e891b13bed6be5ccd95fcbda28a26be39deaaa99886443e9a3f0d2b78"
     },
     {
       "path": "docs/REPRODUCING.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "docs/UPLOAD.md",
-      "size_bytes": 854,
-      "sha256": "12fc90dbdce813572ec7a6d4257d3ed33a5aad3dacf93221e8b7d3686e36b836"
+      "size_bytes": 963,
+      "sha256": "ef0fa880f4fd4024d700c67d560dcce2ae29767ee7a336c9a8b42a8fc43990b7"
     },
     {
       "path": "docs/VERIFICATION.json",
@@ -74,8 +74,8 @@
     },
     {
       "path": "expanded/README.md",
-      "size_bytes": 5547,
-      "sha256": "ec6d51537c599946976fbd8b7e8c73a7b893c9b9a46451d8d8c98c519a3613f1"
+      "size_bytes": 5605,
+      "sha256": "e8881bd2cbe85cf4731dfea14febe582124a69154a8cfabc2951b726b7dc1820"
     },
     {
       "path": "expanded/art.py",

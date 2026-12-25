@@ -1,6 +1,6 @@
 # December manuscript: table and figure guide
 
-[Replication instructions](../docs/REPRODUCING.md) · [Research history](../README.md) · [Original paper](https://doi.org/10.2139/ssrn.7682178)
+[Replication instructions](../docs/REPRODUCING.md) · [Research history](../README.md) · [December paper](https://doi.org/10.2139/ssrn.7823578) · [November paper](https://doi.org/10.2139/ssrn.7682178)
 
 The programs in this directory implement the expanded model. The full run also regenerates the pooled results used in Tables 4 and B2–B3 and Figure B1. Paths below are relative to the repository root; unqualified program and image names are in `expanded/`.
 
